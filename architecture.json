@@ -1,0 +1,77 @@
+{
+  "book_id": "romantic-english-surrealist-class-struggle",
+  "title": "The Cart That Consumes Sound",
+  "tagline": "In a surreal London, a fallen tailor must navigate a world of brass-footed messengers and velvet summonses, where the fabric of society is stitched with threads of envy and remembered ore.",
+  "target_words": 71002,
+  "actual_words": 71002,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Surrealism of Class",
+    "The Craftsmanship of Survival",
+    "Memory as a Buried Resource",
+    "The Whimsical Cruelty of Power"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Brass-Footed Messenger",
+      "words": 5916
+    },
+    {
+      "ch": 2,
+      "title": "A Seam of Cigar Smoke",
+      "words": 5916
+    },
+    {
+      "ch": 3,
+      "title": "A Summons from the Velvet",
+      "words": 5916
+    },
+    {
+      "ch": 4,
+      "title": "The Parasite of Envy",
+      "words": 5916
+    },
+    {
+      "ch": 5,
+      "title": "The Cart That Consumes Sound",
+      "words": 5916
+    },
+    {
+      "ch": 6,
+      "title": "The Inspector's Iron Gaze",
+      "words": 5916
+    },
+    {
+      "ch": 7,
+      "title": "The Reward of Cold Tea",
+      "words": 5916
+    },
+    {
+      "ch": 8,
+      "title": "A Burr in the City's Weave",
+      "words": 5916
+    },
+    {
+      "ch": 9,
+      "title": "Pressure of the Packed Dark",
+      "words": 5916
+    },
+    {
+      "ch": 10,
+      "title": "Threads of Remembered Ore",
+      "words": 5916
+    },
+    {
+      "ch": 11,
+      "title": "A Different Sort of Clientele",
+      "words": 5916
+    },
+    {
+      "ch": 12,
+      "title": "A Pigeon in Cavendish Square",
+      "words": 5916
+    }
+  ]
+}
